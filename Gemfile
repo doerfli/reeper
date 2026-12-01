@@ -9,7 +9,7 @@ gem 'rails', '~> 8.1'
 # Use postgresql as the database for Active Record
 gem 'pg', '>= 0.18'
 # Use Puma as the app server
-gem 'puma', '~> 8.0'
+gem 'puma', '~> 8.1'
 gem 'cssbundling-rails'
 gem 'jsbundling-rails'
 # Use Uglifier as compressor for JavaScript assets
@@ -44,7 +44,7 @@ gem 'bootsnap', '>= 1.1.0', require: false
 
 gem 'mini_magick', '~> 5.4'
 
-gem 'aws-sdk-s3', '~> 1.236', require: false
+gem 'aws-sdk-s3', '~> 1.245', require: false
 
 gem 'kaminari', '>=1.2.1'
 
@@ -102,7 +102,7 @@ gem "propshaft", "~> 1.3"
 
 gem 'sidekiq', '~> 8.1'
 gem 'sidekiq-cron', '~> 2.4'
-gem 'redis', '~> 6.0'
+gem 'redis', '~> 6.1'
 gem 'connection_pool', '~> 3.0'
 
 # fix for CVE-2026-27820
