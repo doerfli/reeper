@@ -27,7 +27,7 @@
     "webpack-cli": "^7.3.1"
   },
   "resolutions": {
-    "dompurify": "3.4.16"
+    "dompurify": "3.5.1"
   },
   "scripts": {
     "copy:fonts": "copyfiles -f node_modules/@fortawesome/fontawesome-free/webfonts/* node_modules/@fontsource/noto-sans/files/* public/webfonts && copyfiles -f node_modules/@fortawesome/fontawesome-free/webfonts/* node_modules/@fontsource/noto-sans/files/* app/assets/builds/webfonts",
