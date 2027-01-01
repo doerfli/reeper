@@ -2,7 +2,7 @@
   "name": "reeper",
   "private": true,
   "dependencies": {
-    "@fontsource/noto-sans": "^5.3.0",
+    "@fontsource/noto-sans": "^5.3.1",
     "@fortawesome/fontawesome-free": "^7.3.1",
     "@hotwired/stimulus": "^3.2.2",
     "@hotwired/stimulus-webpack-helpers": "^1.0.1",
@@ -11,14 +11,14 @@
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "dompurify": "^3.5.0",
+    "dompurify": "^3.5.2",
     "lodash": "^4.17.23",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.35",
     "postcss-cli": "^12.0.0",
     "postcss-import": "^17.0.1",
     "postcss-url": "^10.1.4",
     "tailwindcss": "^4.1.17",
-    "trix": "^2.1.19",
+    "trix": "^2.1.21",
     "turbolinks": "^5.2.0"
   },
   "devDependencies": {
@@ -27,7 +27,7 @@
     "webpack-cli": "^7.3.1"
   },
   "resolutions": {
-    "dompurify": "3.5.1"
+    "dompurify": "3.5.2"
   },
   "scripts": {
     "copy:fonts": "copyfiles -f node_modules/@fortawesome/fontawesome-free/webfonts/* node_modules/@fontsource/noto-sans/files/* public/webfonts && copyfiles -f node_modules/@fortawesome/fontawesome-free/webfonts/* node_modules/@fontsource/noto-sans/files/* app/assets/builds/webfonts",
