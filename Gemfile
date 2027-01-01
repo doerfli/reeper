@@ -9,7 +9,7 @@ gem 'rails', '~> 8.1'
 # Use postgresql as the database for Active Record
 gem 'pg', '>= 0.18'
 # Use Puma as the app server
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 gem 'cssbundling-rails'
 gem 'jsbundling-rails'
 # Use Uglifier as compressor for JavaScript assets
@@ -18,7 +18,7 @@ gem 'uglifier', '>= 1.3.0'
 # gem 'mini_racer', platforms: :ruby
 
 # fix for CVE-2026-41316
-gem 'erb', '~> 6.0.7'
+gem 'erb', '~> 6.1.0'
 
 # Use CoffeeScript for .coffee assets and views
 gem 'coffee-rails', '~> 5.0.0'
@@ -44,7 +44,7 @@ gem 'bootsnap', '>= 1.1.0', require: false
 
 gem 'mini_magick', '~> 5.4'
 
-gem 'aws-sdk-s3', '~> 1.245', require: false
+gem 'aws-sdk-s3', '~> 1.250', require: false
 
 gem 'kaminari', '>=1.2.1'
 
@@ -54,7 +54,7 @@ gem 'omniai', '~> 3.9'
 
 gem 'omniai-mistral', '~> 3.0'
 
-gem 'image_processing', '~> 2.2'
+gem 'image_processing', '~> 2.3'
 
 gem 'dotenv-rails', groups: [:development, :test]
 
@@ -96,7 +96,7 @@ gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 
 gem "ruby-vips", "~> 2.2"
 
-gem "nokogiri", "~> 1.19"
+gem "nokogiri", "~> 1.20"
 
 gem "propshaft", "~> 1.3"
 
